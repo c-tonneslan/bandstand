@@ -33,7 +33,9 @@ function addedLabel(firstSeen: string, today: string): string {
   return d === 0 ? "Just now" : `Added ${d}d ago`;
 }
 
-export const dynamic = "force-dynamic";
+// ISR rather than force-dynamic: the data is bundled JSON, so a 5-minute
+// cache keeps "tonight" current while the CDN serves almost every hit.
+export const revalidate = 300;
 
 export default function NewPage() {
   const today = todayInPhilly();

@@ -22,7 +22,9 @@ export const metadata: Metadata = {
 // or two ahead to navigate into. MonthGrid caps navigation to what's here.
 const HORIZON_DAYS = 70;
 
-export const dynamic = "force-dynamic";
+// ISR rather than force-dynamic: the data is bundled JSON, so a 5-minute
+// cache keeps "tonight" current while the CDN serves almost every hit.
+export const revalidate = 300;
 
 export default function CalendarPage() {
   const start = todayInPhilly();

@@ -24,7 +24,9 @@ export const metadata: Metadata = {
 // active facets into the URL.
 const HORIZON_DAYS = 42;
 
-export const dynamic = "force-dynamic";
+// ISR rather than force-dynamic: the data is bundled JSON, so a 5-minute
+// cache keeps "tonight" current while the CDN serves almost every hit.
+export const revalidate = 300;
 
 export default function BrowsePage() {
   const start = todayInPhilly();

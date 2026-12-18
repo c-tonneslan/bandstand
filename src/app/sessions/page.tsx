@@ -23,7 +23,9 @@ export const metadata: Metadata = {
 
 // Jam-sessions-only view across the next two weeks. The goal: a musician
 // who wants to sit in somewhere this week can scan this list and walk in.
-export const dynamic = "force-dynamic";
+// ISR rather than force-dynamic: the data is bundled JSON, so a 5-minute
+// cache keeps "tonight" current while the CDN serves almost every hit.
+export const revalidate = 300;
 
 export default function SessionsPage() {
   const start = todayInPhilly();

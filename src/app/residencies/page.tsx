@@ -19,7 +19,9 @@ export const metadata: Metadata = {
 
 // Repertory-style residency view: a recurring series is the headline unit, not a
 // grid of dates. Standing sets lead; anything in its final weeks gets flagged.
-export const dynamic = "force-dynamic";
+// ISR rather than force-dynamic: the data is bundled JSON, so a 5-minute
+// cache keeps "tonight" current while the CDN serves almost every hit.
+export const revalidate = 300;
 
 export default function ResidenciesPage() {
   const all = residencies();

@@ -28,9 +28,9 @@ const SERIES_LABEL: Record<string, string> = {
   sun: "Sun",
 };
 
-// Rendered per request so "tonight" always reflects the current Philadelphia date,
-// not the date the site was last deployed.
-export const dynamic = "force-dynamic";
+// ISR rather than force-dynamic: the data is bundled JSON, so a 5-minute
+// cache keeps "tonight" current while the CDN serves almost every hit.
+export const revalidate = 300;
 
 export default function TonightPage() {
   const today = todayInPhilly();
