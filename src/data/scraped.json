@@ -1,31 +1,10 @@
 {
-  "generatedAt": "2026-12-18T15:38:38.476Z",
+  "generatedAt": "2026-12-19T14:54:24.423Z",
   "byVenue": {
     "chris-jazz-cafe": {
       "venueSlug": "chris-jazz-cafe",
-      "scrapedAt": "2026-12-18T15:38:34.442Z",
+      "scrapedAt": "2026-12-19T14:54:18.566Z",
       "events": [
-        {
-          "id": "chris-143798-2026-12-18",
-          "venueSlug": "chris-jazz-cafe",
-          "date": "2026-12-18",
-          "startTime": "19:30",
-          "endTime": "23:00",
-          "name": "Joe Block’s Holiday Extravaganza featuring Vocalists Shabnam Abedi and Imani Rousselle",
-          "performers": [
-            "Shabnam Abedi",
-            "Imani Rouselle",
-            "Noah Halpern",
-            "Dave Mosko",
-            "Mikey Migliore",
-            "Anwar Marshall"
-          ],
-          "kind": "ticketed",
-          "ticketUrl": "https://www.chrisjazzcafe.com/shows/387643",
-          "notes": "Joe Block, piano & MD · Shabnam Abedi, vocals · Imani Rouselle, vocals · Veronica Leahy, alto saxophone · Dylan Band, tenor saxophone · Noah Halpern, trumpet · Dave Mosko, trombone · Mikey Migliore, bass · Anwar Marshall, drums Two sets: 7:30pm, 9:30pm.",
-          "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
-        },
         {
           "id": "chris-143798-2026-12-19",
           "venueSlug": "chris-jazz-cafe",
@@ -45,7 +24,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/387642",
           "notes": "Joe Block, piano & MD · Shabnam Abedi, vocals · Imani Rouselle, vocals · Veronica Leahy, alto saxophone · Dylan Band, tenor saxophone · Noah Halpern, trumpet · Dave Mosko, trombone · Mikey Migliore, bass · Anwar Marshall, drums Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-145764-2026-12-22",
@@ -63,7 +42,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/392226",
           "notes": "Deborah Smith, trombone · Luke O’Reilly, piano · Anwar Marshall, drums · Jason Fraticelli, bass Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-144018-2026-12-23",
@@ -83,7 +62,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/388196",
           "notes": "Tikets selling fast! Get yours before they sell out! · Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-144019-2026-12-24",
@@ -96,7 +75,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/388198",
           "notes": "Set times 7:30pm & 9:00pm Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-144020-2026-12-25",
@@ -109,7 +88,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/388200",
           "notes": "Merry Christmas and Happy Holidays to all our friends and family!",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-144020-2026-12-26",
@@ -122,7 +101,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/388201",
           "notes": "Merry Christmas and Happy Holidays to all our friends and family!",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-143848-2026-12-28",
@@ -135,7 +114,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/387752",
           "notes": "A special holiday performance. Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-145765-2026-12-29",
@@ -155,7 +134,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/392228",
           "notes": "Keith Chasin - Piano · Andrew Carson - Trumpet · Ravi Seenarine - Tenor Sax · Pat Oberstaedt - Bass · Kevin Blanke - Drums Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-144022-2026-12-30",
@@ -168,7 +147,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/388204",
           "notes": "Set Times: 7:30pm & 9:30pm* · General Admission ~ a la carte menu: $25 · Dinner & Show package ~ includes 3-course dinner: $100 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $120 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-145630-2026-12-31",
@@ -181,7 +160,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/391930",
           "notes": "Ring in 2027 with your choice of shows! Come early or late and get the best that Chris' has to offer as we say goodbye to 2026 and welcome a new year in 2027. Two sets: 7pm, 9pm, 11pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-144021-2027-01-01",
@@ -194,7 +173,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/388202",
           "notes": "Wishing all our friends and family a very Happy New Year!",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-144021-2027-01-02",
@@ -207,7 +186,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/388203",
           "notes": "Wishing all our friends and family a very Happy New Year!",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148571-2027-01-05",
@@ -226,7 +205,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/398424",
           "notes": "Lazz Rey, guitar · Matt Kahn, guitar · Finn Carroll, bass · Jennifer McNamara, drums Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148095-2027-01-06",
@@ -244,7 +223,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/397586",
           "notes": "Omeed Nyman - Horns · Rich Budesa - Piano · Mike DeMonte - Drums and Vocals · Chris Pistorino - Upright Bass Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148096-2027-01-07",
@@ -257,7 +236,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/397587",
           "notes": "Set times 7:30pm & 9:00pm Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148438-2027-01-08",
@@ -275,7 +254,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/398202",
           "notes": "Alexander Claffy - Bass · Grant Stewart - Tenor Saxophone · Tim Brey - Piano · Willie Jones III - Drums Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148442-2027-01-09",
@@ -288,7 +267,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/398207",
           "notes": "Show Times: 7:30pm & 9:30pm · General Admission ~ a la carte menu: $40 · Dinner & Show package ~ includes 3-course dinner: $115 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $135 Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146016-2027-01-12",
@@ -301,7 +280,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/392798",
           "notes": "Set times 7:30pm & 9:00pm Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148097-2027-01-13",
@@ -314,7 +293,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/397589",
           "notes": "Set times 7:30pm & 9:00pm Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148819-2027-01-14",
@@ -331,7 +310,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/399063",
           "notes": "Marquis Hill-trumpet · Siya Makuzeni- vocal · Dylan Band - tenor · Junius Paul- bass · Joe Dyson - drums Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146091-2027-01-15",
@@ -344,7 +323,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/393005",
           "notes": "George Colligan, Nicole Glover and Jaleel Shaw Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146419-2027-01-16",
@@ -357,7 +336,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/393765",
           "notes": "Show Times: 7:30pm & 9:30pm · General Admission ~ a la carte menu: $35 · Dinner & Show package ~ includes 3-course dinner: $110 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $130 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-149664-2027-01-19",
@@ -376,7 +355,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/400884",
           "notes": "Matt Kahn, guitar · Anthony Aldissi, piano · Kai Gibson, bass · Logan Bogdan, drums Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148098-2027-01-20",
@@ -389,7 +368,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/397591",
           "notes": "Set times 7:30pm & 9:00pm Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148094-2027-01-21",
@@ -402,7 +381,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/397584",
           "notes": "Set times 7:30pm & 9:00pm Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146420-2027-01-22",
@@ -421,7 +400,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/393767",
           "notes": "Kurt Rosenwinkel - Guitar · Aidan McKeon - Tenor Saxophone · Tim Brey - Piano · Alexander Claffy - Bass · Ofri Nehemya - Drums Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146420-2027-01-23",
@@ -440,7 +419,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/393769",
           "notes": "Kurt Rosenwinkel - Guitar · Aidan McKeon - Tenor Saxophone · Tim Brey - Piano · Alexander Claffy - Bass · Ofri Nehemya - Drums Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-149654-2027-01-26",
@@ -457,7 +436,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/400857",
           "notes": "Matt Kahn, guitar · Kai Gibson bass, · Abraham Burton, tenor saxophone · Don Solomon, drums Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-149673-2027-01-27",
@@ -470,7 +449,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/400907",
           "notes": "Set times 7:30pm & 9:00pm Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148823-2027-01-28",
@@ -483,7 +462,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/399068",
           "notes": "Set times 7:30pm & 9:00pm Two sets: 7:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146957-2027-01-29",
@@ -501,7 +480,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/394847",
           "notes": "Brandon Goldberg - Piano · Peter Washington - Bass · Aaron Kimmel - Drums Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146957-2027-01-30",
@@ -519,7 +498,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/394845",
           "notes": "Brandon Goldberg - Piano · Peter Washington - Bass · Aaron Kimmel - Drums Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146959-2027-02-05",
@@ -532,7 +511,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/394850",
           "notes": "Show Times: 7:30pm & 9:30pm · General Admission ~ a la carte menu: $30 · Dinner & Show package ~ includes 3-course dinner: $105 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $125 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146960-2027-02-06",
@@ -545,7 +524,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/394852",
           "notes": "Show Times: 7:30pm & 9:30pm · General Admission ~ a la carte menu: $35 · Dinner & Show package ~ includes 3-course dinner: $110 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $130 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148074-2027-02-12",
@@ -558,7 +537,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/397538",
           "notes": "Show Times: 7:30pm & 9:30pm Friday ($35) / Saturday ($40) · General Admission ~ a la carte menu: $35 / $40 · Dinner & Show package ~ includes 3-course dinner: $110 / $115 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $130 / $135 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148074-2027-02-13",
@@ -571,7 +550,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/397540",
           "notes": "Show Times: 7:30pm & 9:30pm Friday ($35) / Saturday ($40) · General Admission ~ a la carte menu: $35 / $40 · Dinner & Show package ~ includes 3-course dinner: $110 / $115 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $130 / $135 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148093-2027-02-14",
@@ -584,7 +563,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/397582",
           "notes": "Set Times: 2 PM & 4 PM Two sets: 2pm, 4pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146962-2027-02-19",
@@ -602,7 +581,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/394855",
           "notes": "Jonathan Beshay - Tenor & Soprano Saxophone · Wilfie Williams - Piano · Ahmed McLemore - Bass · Chris Beck - Drums Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148099-2027-02-20",
@@ -615,7 +594,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/397593",
           "notes": "Show Times: 7:30pm & 9:30pm · General Admission ~ a la carte menu: $35 · Dinner & Show package ~ includes 3-course dinner: $110 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $130 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146421-2027-02-26",
@@ -628,7 +607,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/393771",
           "notes": "Admission: Friday = $40, Saturday = $45 Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146421-2027-02-27",
@@ -641,7 +620,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/393773",
           "notes": "Admission: Friday = $40, Saturday = $45 Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146967-2027-03-05",
@@ -654,7 +633,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/394863",
           "notes": "Show Times: 7:30pm & 9:30pm · General Admission ~ a la carte menu: $35 · Dinner & Show package ~ includes 3-course dinner: $110 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $130 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146967-2027-03-06",
@@ -667,7 +646,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/394865",
           "notes": "Show Times: 7:30pm & 9:30pm · General Admission ~ a la carte menu: $35 · Dinner & Show package ~ includes 3-course dinner: $110 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $130 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146969-2027-03-12",
@@ -680,7 +659,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/394868",
           "notes": "Show Times: 7:30pm & 9:30pm · General Admission ~ a la carte menu: $30 · Dinner & Show package ~ includes 3-course dinner: $105 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $125 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-146970-2027-03-13",
@@ -700,7 +679,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/394871",
           "notes": "Anthony Hervey - Trumpet · Langston Hughes II - Alto Saxophone · Aayushi Karnik - Guitar · Tyler Bullock - Piano · Jonathan Muir-Cotton - Bass · Tyson Jackson - Drums Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148582-2027-03-19",
@@ -713,7 +692,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/398439",
           "notes": "Show Times: 7:30pm & 9:30pm · General Admission ~ a la carte menu: $25 · Dinner & Show package ~ includes 3-course dinner: $100 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $120 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148105-2027-03-26",
@@ -726,7 +705,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/397602",
           "notes": "Show Times: 7:30pm & 9:30pm · General Admission ~ a la carte menu: $25 · Dinner & Show package ~ includes 3-course dinner: $100 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $120 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148101-2027-03-27",
@@ -739,7 +718,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/397597",
           "notes": "Show Times: 7:30pm & 9:30pm · General Admission ~ a la carte menu: $30 · Dinner & Show package ~ includes 3-course dinner: $105 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $125 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148068-2027-04-17",
@@ -752,7 +731,7 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/397522",
           "notes": "Show Times: 7:30pm & 9:30pm · General Admission ~ a la carte menu: $35 · Dinner & Show package ~ includes 3-course dinner: $110 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $130 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         },
         {
           "id": "chris-148070-2027-05-08",
@@ -765,14 +744,14 @@
           "ticketUrl": "https://www.chrisjazzcafe.com/shows/397529",
           "notes": "Show Times: 7:30pm & 9:30pm · General Admission ~ a la carte menu: $35 · Dinner & Show package ~ includes 3-course dinner: $110 · VIP Dinner & Show package ~ includes 3-course dinner and stage-front seating: $130 · (Beverages not included) Two sets: 7:30pm, 9:30pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.442Z"
+          "verifiedAt": "2026-12-19T14:54:18.566Z"
         }
       ],
       "warnings": []
     },
     "south-jazz-kitchen": {
       "venueSlug": "south-jazz-kitchen",
-      "scrapedAt": "2026-12-18T15:38:34.858Z",
+      "scrapedAt": "2026-12-19T14:54:19.094Z",
       "events": [
         {
           "id": "south-carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day-2026-12-18",
@@ -785,7 +764,7 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/shows/13602/2026-12-18",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day-2026-12-19",
@@ -798,7 +777,7 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/shows/13602/2026-12-18",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-carol-riddick-a-holiday-to-remember-dec-18-20-showtimes-vary-by-day-2026-12-20",
@@ -811,7 +790,7 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/shows/13602/2026-12-18",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-maya-belardo-v-shayne-frederick-home-for-the-holidays-dec-24-630pm-900pm-2026-12-24",
@@ -824,7 +803,7 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/s/maya-belardo-v-shayne-frederick-home-for-the-holidays",
           "notes": "Two sets: 6:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-nasir-dickerson-presents-a-kwanzaa-celebration-experience-bridging-the-black-diaspora-discipline-and-jazz-expression-dec-26-27-showtimes-vary-by-day-2026-12-26",
@@ -837,7 +816,7 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/shows/13658/2026-12-26",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-nasir-dickerson-presents-a-kwanzaa-celebration-experience-bridging-the-black-diaspora-discipline-and-jazz-expression-dec-26-27-showtimes-vary-by-day-2026-12-27",
@@ -850,7 +829,7 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/shows/13658/2026-12-26",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-new-years-eve-2026-early-dinner-show-the-arpeggio-jazz-ensemble-featuring-sherry-butler-warren-cooper-seatings-at-630-and-700pm-copy-2026-12-31",
@@ -862,7 +841,7 @@
           "kind": "ticketed",
           "ticketUrl": "https://south-jazz.turntabletickets.com/shows/14150/2026-12-31",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-new-years-eve-2026-early-dinner-show-the-arpeggio-jazz-ensemble-featuring-sherry-butler-warren-cooper-seatings-at-630-and-700pm-2026-12-31",
@@ -874,7 +853,7 @@
           "kind": "ticketed",
           "ticketUrl": "https://south-jazz.turntabletickets.com/s/new-years-eve-at-south-jazz-club-with-the-arpeggio-jazz-ensemble-early-dinner-jazz-set-630-700pm-seating",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-late-dinner-jazz-show-new-years-eve-thurs-dec-31-2026-the-arpeggio-jazz-ensemble-featuring-sherry-butler-warren-cooper-seatings-at-930-1000pm-copy-2027-01-02",
@@ -887,7 +866,7 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/shows/13985/2027-01-02",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-late-dinner-jazz-show-new-years-eve-thurs-dec-31-2026-the-arpeggio-jazz-ensemble-featuring-sherry-butler-warren-cooper-seatings-at-930-1000pm-copy-2027-01-03",
@@ -900,7 +879,7 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/shows/13985/2027-01-02",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-lawrence-weas-newton-thurs-jan-7-630pm-900pm-2027-01-07",
@@ -913,7 +892,7 @@
           "ticketUrl": "https://www.exploretock.com/south-unscripted-jazz-philadelphia/",
           "notes": "Two sets: 6:30pm, 9pm.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-emily-braden-soul-in-the-songbook-fri-sat-sun-jan-8-10-showtimes-vary-by-day-2027-01-08",
@@ -926,7 +905,7 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/r/emily-braden-soul-in-the-songbook",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-emily-braden-soul-in-the-songbook-fri-sat-sun-jan-8-10-showtimes-vary-by-day-2027-01-09",
@@ -939,7 +918,7 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/r/emily-braden-soul-in-the-songbook",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-emily-braden-soul-in-the-songbook-fri-sat-sun-jan-8-10-showtimes-vary-by-day-2027-01-10",
@@ -952,7 +931,7 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/r/emily-braden-soul-in-the-songbook",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-charlene-holloway-thurs-jan-14-630pm-900pm-presented-by-unscripted-jazz-2027-01-14",
@@ -965,7 +944,7 @@
           "ticketUrl": "https://www.exploretock.com/south-unscripted-jazz-philadelphia/",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-majid-khaliq-have-breath-will-string-featuring-saniyyah-fri-sat-sun-jan-15-17-showtimes-vary-by-day-2027-01-15",
@@ -978,7 +957,7 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/s/majid-khaliq-have-breath-will-string-featuring-saniyyah",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-majid-khaliq-have-breath-will-string-featuring-saniyyah-fri-sat-sun-jan-15-17-showtimes-vary-by-day-2027-01-16",
@@ -991,7 +970,7 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/s/majid-khaliq-have-breath-will-string-featuring-saniyyah",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         },
         {
           "id": "south-majid-khaliq-have-breath-will-string-featuring-saniyyah-fri-sat-sun-jan-15-17-showtimes-vary-by-day-2027-01-17",
@@ -1004,14 +983,14 @@
           "ticketUrl": "https://south-jazz.turntabletickets.com/s/majid-khaliq-have-breath-will-string-featuring-saniyyah",
           "notes": "Showtimes vary by day, see venue.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:34.858Z"
+          "verifiedAt": "2026-12-19T14:54:19.094Z"
         }
       ],
       "warnings": []
     },
     "jazz-philadelphia": {
       "venueSlug": "jazz-philadelphia",
-      "scrapedAt": "2026-12-18T15:38:35.172Z",
+      "scrapedAt": "2026-12-19T14:54:19.379Z",
       "events": [],
       "warnings": [
         "unmatched venue \"Records Forever\" for \"Source: COLTRANE | Honoring John Coltrane through a Vinyl + Digital Listening Game presented by Coltrane 100 Philly\"",
@@ -1022,7 +1001,7 @@
     },
     "ars-nova": {
       "venueSlug": "ars-nova",
-      "scrapedAt": "2026-12-18T15:38:36.373Z",
+      "scrapedAt": "2026-12-19T14:54:20.446Z",
       "events": [
         {
           "id": "an-hannah-marks-feed-the-fire-2027-01-14",
@@ -1035,7 +1014,7 @@
           "ticketUrl": "https://www.arsnovaworkshop.org/programs/hannah-marks-feed-the-fire/",
           "notes": "Ars Nova Workshop presents the rising star bassist Hannah Marks with her quartet Feed the Fire at Solar Myth on Thursday, January 14.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:36.373Z"
+          "verifiedAt": "2026-12-19T14:54:20.446Z"
         },
         {
           "id": "an-tim-bernes-big-satan-2027-01-29",
@@ -1048,7 +1027,7 @@
           "ticketUrl": "https://www.arsnovaworkshop.org/programs/tim-bernes-big-satan/",
           "notes": "Ars Nova Workshop is thrilled to kick off 2027 with the return of renowned saxophonist Tim Berne and his blistering trio Big Satan, featuring regular collaborators Marc Ducret and Tom Rainey, at Solar Myth on Friday, ...",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:36.373Z"
+          "verifiedAt": "2026-12-19T14:54:20.446Z"
         },
         {
           "id": "an-allison-miller-boom-tic-boom-2027-02-20",
@@ -1061,7 +1040,7 @@
           "ticketUrl": "https://www.arsnovaworkshop.org/programs/allison-miller-boom-tic-boom/",
           "notes": "Please join Ars Nova Workshop for the return of eclectic drummer Allison Miller and her inventive sextet Boom Tic Boom at Solar Myth on Saturday, February 20, 2027.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:36.373Z"
+          "verifiedAt": "2026-12-19T14:54:20.446Z"
         },
         {
           "id": "an-immanuel-wilkins-2027-02-21",
@@ -1074,7 +1053,7 @@
           "ticketUrl": "https://www.arsnovaworkshop.org/programs/immanuel-wilkins/",
           "notes": "Ars Nova Workshop partners with the renowned PRISM Saxophone Quartet to premiere a newly commissioned piece by the acclaimed saxophonist and composer Immanuel Wilkins at Solar Myth on Sunday, February 21, 2027.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:36.373Z"
+          "verifiedAt": "2026-12-19T14:54:20.446Z"
         },
         {
           "id": "an-aja-monet-2027-02-22",
@@ -1087,7 +1066,7 @@
           "ticketUrl": "https://www.arsnovaworkshop.org/programs/aja-monet/",
           "notes": "Ars Nova Workshop is excited to present aja monet at Solar Myth for two sets on Monday, February 22, 2027.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:36.373Z"
+          "verifiedAt": "2026-12-19T14:54:20.446Z"
         },
         {
           "id": "an-john-zorns-flatlands-2-2027-03-12",
@@ -1100,7 +1079,7 @@
           "ticketUrl": "https://www.arsnovaworkshop.org/programs/john-zorns-flatlands-2/",
           "notes": "Ars Nova Workshop is thrilled to present Flatlands, the new power trio assembled by prolific experimentalist John Zorn, at Solar Myth on Friday, March 12, 2027.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:36.373Z"
+          "verifiedAt": "2026-12-19T14:54:20.446Z"
         },
         {
           "id": "an-guitar-choir-nels-cline-anthony-pirog-joel-harrison-gregg-belisle-chi-2027-04-11",
@@ -1113,7 +1092,7 @@
           "ticketUrl": "https://www.arsnovaworkshop.org/programs/guitar-choir-nels-cline-anthony-pirog-joel-harrison-gregg-belisle-chi/",
           "notes": "Ars Nova Workshop is excited to present the six-string mastery of the all-star Guitar Choir, featuring Nels Cline, Anthony Pirog, Joel Harrison and Gregg Belisle Chi, at Solar Myth  on Sunday, April 11, 2027.",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:36.373Z"
+          "verifiedAt": "2026-12-19T14:54:20.446Z"
         }
       ],
       "warnings": [
@@ -1126,7 +1105,7 @@
     },
     "squarespace": {
       "venueSlug": "squarespace",
-      "scrapedAt": "2026-12-18T15:38:37.744Z",
+      "scrapedAt": "2026-12-19T14:54:23.739Z",
       "events": [
         {
           "id": "sq-khyber-pass-pub-events-riot-nerds-8th-annual-goth-nye-dance-party-2026-12-31",
@@ -1139,7 +1118,7 @@
           "ticketUrl": "https://khyberpasspub.com/events/riot-nerds-8th-annual-goth-nye-dance-party",
           "notes": "https://www.eventbrite.com/e/goth-new-years-eve-dance-party-tickets-2003583693763?aff=oddtdtcreator&amp;keep_tld=true",
           "confidence": "verified",
-          "verifiedAt": "2026-12-18T15:38:37.744Z"
+          "verifiedAt": "2026-12-19T14:54:23.739Z"
         }
       ],
       "warnings": []
